@@ -1,31 +1,28 @@
 
+<div align="center">
 
-  <h1>Hi 👋, I'm Balachandru K </h1>
- 
-  <h3>AI & Data Science Undergraduate | Python Developer | Aspiring Data & Software Professional</h3>
+# Hi 👋, I'm Balachandru K
 
-  <br/>
+### AI & Data Science Undergraduate | Python & Web Developer | Aspiring Software Engineer
 
-  <!-- ANIMATED TYPING SUBTITLE -->
-  <a href="https://github.com/chandru170">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=B.Tech+AI+%26+Data+Science+Student;Full-Stack+Development+Intern;Python+%26+Django+Developer;Exploratory+Data+Analysis+Enthusiast" alt="Typing SVG Animation" />
-  </a>
+<br/>
 
-  <br/><br/>
+<a href="https://github.com/chandru170">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=B.Tech+AI+%26+Data+Science+Student;Python+%26+Django+Developer;React+%26+TypeScript+Developer;Data+Analysis+%26+EDA+Enthusiast;Building+Solutions+for+Real-World+Problems" alt="Typing SVG"/>
+</a>
 
-  <!-- CONTACT & METRIC BADGES -->
-  <a href="https://linkedin.com/in/balachandru-k">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge" />
-  </a>
-  <a href="mailto:balachandru187@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Badge" />
-  </a>
-  <a href="https://github.com/chandru170">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge" />
-  </a>
-  <a href="https://github.com/chandru170">
-    <img src="https://komarev.com/ghpvc/?username=chandru170&color=8A2BE2&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-  </a>
+<br/><br/>
+
+<a href="https://linkedin.com/in/balachandru-k">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:balachandru187@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+</a>
+<a href="https://github.com/chandru170">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=chandru170&color=8A2BE2&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
 
 </div>
 
@@ -33,162 +30,270 @@
 
 ---
 
-<!-- 2. ABOUT ME SECTION -->
-## 👨‍💻 About Me <img align="right" src="./assets/mario-jump.gif" height="40" alt="Mario Jump" />
+## 👨‍💻 About Me
 
-- 🎓 **Education:** Pursuing **B.Tech in Artificial Intelligence and Data Science** (Major: Data Science) at **Adithya Institute of Technology**, Coimbatore, Tamil Nadu (*Expected Graduation: September 2027*).
-- 💼 **Experience:** Hands-on **Full-Stack Development Internship** experience at **Accent Techno** (May 2025 – June 2025).
-- 🛠️ **Core Stack:** Proficient in **Python**, **Django**, **HTML**, **CSS**, **SQL**, and **Data Analysis** libraries.
-- 🎯 **Technical Goals:** Focused on building responsive CRUD web applications, analyzing datasets to extract actionable insights, and writing clean, efficient code.
-- 📍 **Location:** Coimbatore, Tamil Nadu, India.
+- 🎓 Pursuing **B.Tech in Artificial Intelligence and Data Science (Major: Data Science)** at **Adithya Institute of Technology**, Coimbatore, Tamil Nadu.
+- 📅 Expected Graduation: September 2027.
+- 💼 Completed a **Full-Stack Development Internship** at **Accent Techno** (May 2025 – June 2025).
+- 💻 Interested in Python development, full-stack web applications, and data analytics.
+- 🚀 Developed **MelodyMetric Studio**, a browser-based Digital Audio Workstation to make music creation accessible without physical instruments.
+- 🧠 Passionate about solving real-world problems through software engineering and data-driven solutions.
+- 🎯 Continuously improving my skills in Python, Django, React, TypeScript, SQL, and Data Science.
+- 📍 Coimbatore, Tamil Nadu, India.
 
 ---
 
-<!-- 3. TECH STACK SECTION -->
-## 🛠️ Tech Stack <img align="right" src="./assets/mario-jump.gif" height="40" alt="Mario Jump" />
+## 🛠️ Tech Stack
 
-### 💻 Programming & Web Frameworks
+### 💻 Programming Languages
+
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+</p>
+
+### ⚙️ Frameworks & Web Technologies
+
+<p>
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
+  <img src="https://img.shields.io/badge/Web_Audio_API-FFB000?style=for-the-badge&logo=webaudio&logoColor=black" alt="Web Audio API"/>
 </p>
 
 ### 📊 Data Science & Analytics
+
 <p>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
 </p>
 
-### 🗄️ Database & Developer Tools
+### 🗄️ Database & Storage Technologies
+
 <p>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/IndexedDB-4479A1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="IndexedDB"/>
+  <img src="https://img.shields.io/badge/LocalStorage-333333?style=for-the-badge&logo=googlechrome&logoColor=white" alt="LocalStorage"/>
 </p>
 
-### 🧠 Domain & Professional Competencies
-- **Data Science:** Data Cleaning, Data Visualization, Exploratory Data Analysis (EDA)
-- **Web Engineering:** CRUD Architecture, Component Maintenance, Responsive UI Design
-- **Soft Skills:** Problem Solving, Teamwork, Technical Communication, Time Management
+### 🔧 Developer Tools & Platforms
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
+  <img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google AI Studio"/>
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva"/>
+</p>
 
 ---
 
-<!-- 4. FEATURED PROJECTS SECTION -->
-## 🚀 Featured Projects <img align="right" src="./assets/mario-jump.gif" height="40" alt="Mario Jump" />
+## 🧠 Domain & Professional Competencies
 
-### 📱 [Student Management System](https://github.com/chandru170/student-management-system)
-> **Tech Stack:** `Python` | `Django` | `HTML` | `CSS`  
-> **Links:** [💻 Code Repository](https://github.com/chandru170/student-management-system) | [🚀 Live Demo](https://github.com/chandru170/student-management-system) <!-- Replace link with live deployment URL when ready -->
+**📊 Data Science & Analytics**
+- Data Cleaning and Data Preprocessing
+- Exploratory Data Analysis (EDA)
+- Data Visualization and Statistical Interpretation
+- Working with Structured Datasets using Pandas and NumPy
 
-- Engineered a web application to manage student records with complete **CRUD** (Create, Read, Update, Delete) functionality.
-- Designed user interfaces using HTML and CSS while building backend application logic with Django.
+**💻 Web & Software Engineering**
+- Frontend Development and Responsive UI Design
+- Backend Development using Python and Django
+- React Component Development and TypeScript
+- CRUD Application Architecture
+- API Integration and Application Development
+
+**🎧 Audio & Application Engineering**
+- Web Audio API and Browser-Based Audio Applications
+- MIDI Input, Timing and Audio Scheduling Concepts
+- Multitrack Recording and Playback Workflows
+- Audio Performance Optimization and Debugging
+
+**🚀 Development & Deployment**
+- Git Version Control and GitHub Repository Management
+- Vercel Deployment and Continuous Deployment Workflows
+- Application Testing and Troubleshooting
+- Problem Analysis and Feature Implementation
+
+**🤝 Professional Skills**
+- Problem Solving
+- Analytical Thinking
+- Team Collaboration
+- Technical Communication
+- Time Management
+- Continuous Learning
+
+---
+
+## 🚀 Featured Projects
+
+### 🎹 MelodyMetric Studio – Browser-Based Digital Audio Workstation
+
+**A real-world problem-solving project designed to make music creation accessible without physical instruments or dedicated studio facilities.**
+
+<p>
+  <a href="https://melodymetric.vercel.app/">
+    <img src="https://img.shields.io/badge/Live_Application-Visit_Project-DAA520?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Application"/>
+  </a>
+  <a href="https://github.com/chandru170/melody-metric-studio">
+    <img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository"/>
+  </a>
+</p>
+
+**Technology Stack:** `React` `TypeScript` `JavaScript` `Vite` `Web Audio API`
+
+**Key Features & Engineering Contributions**
+
+- 🎹 Developed a library of 80 virtual instruments covering multiple musical styles.
+- 🥁 Implemented 24 drum kits and a flexible 16–64 step sequencer.
+- 🎧 Built multitrack recording and playback workflows with independent track voice management.
+- 🎚️ Integrated an 18-unit reorderable audio effects rack.
+- 🎼 Developed an interactive virtual keyboard for computer-based music creation.
+- 💾 Implemented local project persistence, automatic draft recovery, and Google account-based project library functionality.
+- ⚡ Worked on audio scheduling, MIDI timing precision, sample preloading, and multitrack playback improvements.
+- 🔧 Used GitHub for source control and Vercel for public deployment.
+
+**Problem Statement:** Limited access to physical instruments and dedicated music facilities can prevent students from exploring their musical interests.
+
+**Solution:** A browser-based music studio that enables users to create, record, and arrange music using virtual instruments.
+
+**Development Approach:** Started with manually developed application foundations and Web Audio API concepts, then expanded and improved the application using Google AI Studio.
+
+**Future Scope:** Integrating generative AI music assistance to support beginners in composing melodies and learning music production.
 
 <br/>
 
-### 📊 [Data Analysis Projects](https://github.com/chandru170/data-analysis-projects)
-> **Tech Stack:** `Python` | `Pandas` | `Matplotlib` | `EDA`  
-> **Links:** [💻 Code Repository](https://github.com/chandru170/data-analysis-projects) | [🚀 Live Demo](https://github.com/chandru170/data-analysis-projects) <!-- Replace link with notebook / app link when ready -->
+### 📊 Data Analysis Projects
 
-- Performed end-to-end data cleaning, visual representation, and exploratory data analysis on structured datasets using Python.
-- Applied core Data Science principles to interpret complex datasets and produce meaningful insights.
+**Technology Stack:** `Python` `Pandas` `NumPy` `Matplotlib` `Jupyter Notebook`
+
+<a href="https://github.com/chandru170/data-analysis-projects">
+  <img src="https://img.shields.io/badge/GitHub-Explore_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Data Analysis Repository"/>
+</a>
+
+- Explore structured datasets through data cleaning and exploratory data analysis.
+- Apply Python libraries to identify patterns and trends.
+- Create visualizations to communicate meaningful information.
+- Practice analytical thinking and data-driven problem solving.
 
 ---
 
-<!-- 5. EXPERIENCE SECTION -->
-## 💼 Internship Experience <img align="right" src="./assets/mario-jump.gif" height="40" alt="Mario Jump" />
+## ⭐ Popular Repository
 
-### **Full-Stack Development Intern** | Accent Techno
-*May 2025 – June 2025*
+<div align="center">
+
+<a href="https://github.com/chandru170/melody-metric-studio">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=chandru170&repo=melody-metric-studio&theme=tokyonight&hide_border=true" alt="MelodyMetric Studio Repository Card"/>
+</a>
+
+<br/><br/>
+
+**Explore the live project:**  
+https://melodymetric.vercel.app/
+
+</div>
+
+---
+
+## 💼 Internship Experience
+
+### Full-Stack Development Intern | Accent Techno
+
+**May 2025 – June 2025**
 
 - Assisted in developing and maintaining web application components using HTML, CSS, and Django.
-- Collaborated with team members to analyze project requirements and implement practical technical solutions.
-- Supported daily development tasks, improving team productivity and workflow efficiency.
-- Managed multiple assignments while consistently meeting target deadlines.
+- Collaborated with team members to understand project requirements and implement practical technical solutions.
+- Supported development tasks and application maintenance.
+- Managed assigned tasks while working towards project deadlines.
 - Strengthened teamwork, communication, and software development practices in a professional environment.
 
 ---
 
-<!-- EDUCATION SECTION -->
 ## 🎓 Education
 
-### **Adithya Institute of Technology** | Coimbatore, Tamil Nadu
-- **Degree:** Bachelor of Technology (B.Tech.) in Artificial Intelligence and Data Science
+### Adithya Institute of Technology | Coimbatore, Tamil Nadu
+
+- **Degree:** Bachelor of Technology (B.Tech.)
+- **Specialization:** Artificial Intelligence and Data Science
 - **Major:** Data Science
 - **Expected Graduation:** September 2027
 
 ---
 
-<!-- CERTIFICATIONS SECTION -->
 ## 📜 Certifications
 
-- 🐍 **Python for Data Science**
-- 🌐 **HTML & CSS Bootcamp**
-- 🗄️ **SQL Bootcamp**
-- 🎨 **Canva for Beginners**
+- 🐍 Python for Data Science
+- 🌐 HTML & CSS Bootcamp
+- 🗄️ SQL Bootcamp
+- 🎨 Canva for Beginners
 
 ---
 
-<!-- GITHUB ANALYTICS SECTION -->
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=chandru170&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chandru170&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="49%" />
 
-  <br/><br/>
+<img src="https://github-readme-stats.vercel.app/api?username=chandru170&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="49%"/>
 
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=chandru170&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chandru170&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="49%"/>
 
-  <br/><br/>
+<br/><br/>
 
-  <!-- CONTRIBUTION SNAKE GRAPH -->
-  <h3>🐍 GitHub Contribution Snake</h3>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chandru170/chandru170/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chandru170/chandru170/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/chandru170/chandru170/output/github-contribution-grid-snake.svg" />
-  </picture>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=chandru170&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" width="100%"/>
+
+<br/><br/>
+
+### 🐍 GitHub Contribution Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chandru170/chandru170/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chandru170/chandru170/output/github-contribution-grid-snake.svg"/>
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/chandru170/chandru170/output/github-contribution-grid-snake.svg"/>
+</picture>
+
 </div>
 
 ---
 
-<!-- CURRENT FOCUS SECTION -->
 ## 🎯 Current Focus
 
-- 🐍 **Python Ecosystem:** Expanding proficiency in Python Data Science libraries & Django backend workflows.
-- 🗄️ **Database Management:** Deepening knowledge of SQL schema design and query execution.
-- 🔀 **Version Control:** Adopting Git branching strategies and repository management practices.
-- 💻 **Portfolio Building:** Developing practical projects in full-stack web development and data analytics.
+- 🐍 Improving Python programming and Django backend development.
+- ⚛️ Building responsive applications using React and TypeScript.
+- 📊 Strengthening Data Science, EDA, and analytical skills.
+- 🗄️ Practicing SQL and database management.
+- 🚀 Developing practical projects and improving software engineering skills.
+- 🤖 Exploring AI-assisted application development and generative AI integration.
 
 ---
 
-<!-- CONNECT WITH ME SECTION -->
 ## 🤝 Connect With Me
 
 <div align="center">
 
-  <a href="https://linkedin.com/in/balachandru-k">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:balachandru187@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://github.com/chandru170">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge" />
-  </a>
+<a href="https://linkedin.com/in/balachandru-k">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 
-  <br/><br/>
+<a href="mailto:balachandru187@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+</a>
 
-  <sub><i>"Transforming data into insights and building web solutions one commit at a time."</i></sub>
+<a href="https://github.com/chandru170">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
-  <br/><br/>
+<br/><br/>
 
-  <!-- MARIO FOOTER ANIMATION (Local Asset) -->
-  <img src="./assets/mario-banner.gif" width="100%" alt="Mario Divider Footer" />
+<sub><i>"Transforming ideas into solutions, exploring data, and building meaningful applications one commit at a time."</i></sub>
+
+<br/><br/>
+
+<img src="./assets/mario-banner.gif" width="100%" alt="Mario Footer Animation"/>
 
 </div>
