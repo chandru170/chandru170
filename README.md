@@ -181,24 +181,6 @@
 - Apply Python libraries to identify patterns and trends.
 - Create visualizations to communicate meaningful information.
 - Practice analytical thinking and data-driven problem solving.
-
----
-
-## ⭐ Popular Repository
-
-<div align="center">
-
-<a href="https://github.com/chandru170/melody-metric-studio">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=chandru170&repo=melody-metric-studio&theme=tokyonight&hide_border=true" alt="MelodyMetric Studio Repository Card"/>
-</a>
-
-<br/><br/>
-
-**Explore the live project:**  
-https://melodymetric.vercel.app/
-
-</div>
-
 ---
 
 ## 💼 Internship Experience
